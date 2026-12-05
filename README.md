@@ -17,10 +17,10 @@ and connecting those fields to produce something genuinely new.
 
 ## Granted Patents
 
-### GB2615187.8 — CNT-NEMS Acoustic Switch Architecture
+### GB2615187.8 — CNT-NEMS  Switch Architecture
 **UK Intellectual Property Office**
 
-Carbon nanotube nanoelectromechanical switches activated by bulk acoustic waves  
+Carbon nanotube nanoelectromechanical switches activated by waves  
 propagating through a silicon substrate via an aluminium nitride piezoelectric layer.  
 Designed for zero-leakage power gating in integrated circuits, with ongoing  
 exploration into physical hardware identity applications.
@@ -68,7 +68,7 @@ and systems design from an independent, cross-disciplinary perspective.
 
 ## Contact
 
-**Email:** AribeaIA@Proton.me  
+**Email:** AribeaIA@GRGSolver.UK
 **Location:** Scottish Highlands, United Kingdom  
 **Website:** [gasuky.github.io/GRSolver](https://gasuky.github.io/GRSolver)
 
