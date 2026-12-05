@@ -240,6 +240,21 @@
     line-height: 1.65;
   }
 
+  .project-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 2px;
+  }
+
+  .project-link:hover { color: var(--gold); border-color: var(--gold); }
+
   /* ── CONTACT ── */
   .contact-block {
     display: flex;
@@ -281,9 +296,10 @@
 
   /* ── RESPONSIVE ── */
   @media (max-width: 600px) {
-    nav a { margin: 0 10px; font-size: 10px; }
+    nav a { margin: 0 8px; font-size: 10px; letter-spacing: 1px; }
     h1 { font-size: 2rem; }
     .patent-card { padding-left: 16px; }
+    .contact-line { flex-direction: column; align-items: flex-start; gap: 2px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -304,6 +320,7 @@
 <nav>
   <a href="#about">About</a>
   <a href="#patents">Patents</a>
+  <a href="#research">Research</a>
   <a href="#projects">Projects</a>
   <a href="#contact">Contact</a>
 </nav>
@@ -375,7 +392,6 @@
     <div class="container">
       <h2>UK Patent Applications</h2>
 
-      <!-- Patent 1: SAM -->
       <div class="patent-card">
         <p class="patent-number">GB2614957.5 · Filed June 2026</p>
         <p class="patent-title">Molecular Dielectric Interface for Piezoelectric-Semiconductor Integration</p>
@@ -392,7 +408,6 @@
         <p class="patent-issuer">UK Intellectual Property Office</p>
       </div>
 
-      <!-- Patent 2: CNT-NEMS -->
       <div class="patent-card">
         <p class="patent-number">GB2615187.8 · Filed July 2026</p>
         <p class="patent-title">Carbon Nanotube Nanoelectromechanical Architecture for Integrated Circuit Control</p>
@@ -410,7 +425,6 @@
         <p class="patent-issuer">UK Intellectual Property Office</p>
       </div>
 
-      <!-- Patent 3: Graphene memory -->
       <div class="patent-card">
         <p class="patent-number">SR0000258641 · Filed 19 September 2026</p>
         <p class="patent-title">Non-Volatile Memory Device Incorporating a Graphene Network and Piezoelectric Substrate</p>
@@ -428,7 +442,6 @@
         <p class="patent-issuer">UK Intellectual Property Office</p>
       </div>
 
-      <!-- Patent 4: Unified RAM -->
       <div class="patent-card">
         <p class="patent-number">SR0000258641-A · Filed 22 September 2026</p>
         <p class="patent-title">Unified Volatile and Non-Volatile Memory Architecture for Direct Microprocessor Integration</p>
@@ -444,6 +457,31 @@
           system RAM in consumer computing hardware.
         </p>
         <p class="patent-issuer">UK Intellectual Property Office</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- OPEN RESEARCH -->
+  <section id="research">
+    <div class="container">
+      <h2>Open Research</h2>
+
+      <div class="project-card">
+        <p class="project-label">Preventive Medicine · Hypothesis Paper · October 2026</p>
+        <p class="project-title">A Layperson's Hypothesis on Sequential Preventive Intervention for Somatic TP53 Mutation Reduction</p>
+        <p class="project-body">
+          An open-access hypothesis paper proposing that four independently documented
+          mechanisms — vitamin C–driven TET enzyme activity, low-intensity pulsed
+          ultrasound, vitamin D–dependent DNA repair signalling, and near-infrared
+          photobiomodulation — could be combined into a low-cost, sequential
+          preventive protocol aimed at reducing spontaneous TP53 mutations.
+          Written without institutional affiliation, laboratory access or funding,
+          deliberately left unpatented, and offered freely to any researcher able
+          to test it. It is a hypothesis, not a clinical result: the paper sets out
+          the experiments needed to confirm or refute it.
+        </p>
+        <a class="project-link" href="https://zenodo.org/records/23454280" target="_blank" rel="noopener">Read the paper on Zenodo →</a>
       </div>
 
     </div>
@@ -484,7 +522,7 @@
         <p class="project-title">Technology Challenge Solving</p>
         <p class="project-body">
           Active participant in open innovation platforms including InnoCentive,
-          yet2, and Wazuku. I engage with unsolved technical problems across
+          yet2, and Wazoku. I engage with unsolved technical problems across
           materials science, hardware engineering, and systems design —
           contributing conceptual solutions from an independent,
           cross-disciplinary perspective.
@@ -510,7 +548,7 @@
         <div class="contact-line">
           <span class="contact-label">Email</span>
           <span class="contact-value">
-            <a href="mailto:AribeaIA@Proton.me">AribeaIA@Proton.me</a>
+            <a href="mailto:aribeaia@grgsolver.uk">aribeaia@grgsolver.uk</a>
           </span>
         </div>
       </div>
